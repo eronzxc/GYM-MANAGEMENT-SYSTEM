@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IronPeak Gym Management System</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========================================================
+    TOP NAVIGATION BAR
+    Ang bawat button ay tumatawag ng showPage() mula sa main.js
+  ======================================================== -->
+  <div class="topbar">
+    <div class="logo">
+      <i class="ti ti-barbell"></i>
+      IronPeak Gym
+    </div>
+    <nav class="nav">
+      <button class="nav-btn active" onclick="showPage('dashboard', this)">
+        <i class="ti ti-layout-dashboard"></i> Dashboard
+      </button>
+      <button class="nav-btn" onclick="showPage('members', this)">
+        <i class="ti ti-users"></i> Members
+      </button>
+      <button class="nav-btn" onclick="showPage('attendance', this)">
+        <i class="ti ti-scan"></i> Attendance
+      </button>
+      <button class="nav-btn" onclick="showPage('payments', this)">
+        <i class="ti ti-credit-card"></i> Payments
+      </button>
+      <button class="nav-btn" onclick="showPage('classes', this)">
+        <i class="ti ti-calendar-event"></i> Classes
+      </button>
+    </nav>
+  </div>
+
+  <!-- ========================================================
+    MAIN CONTENT AREA
+    Lahat ng components ay nire-render dito ng main.js
+  ======================================================== -->
+  <main id="app-content" class="content"></main>
+
+  <!-- ========================================================
+    SCRIPT
+    type="module" ang kailangan para gumana ang import/export
+  ======================================================== -->
+  <script type="module" src="src/main.js"></script>
+
+</body>
+</html>
